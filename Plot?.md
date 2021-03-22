@@ -1,0 +1,1 @@
+Cadets X and Y are out for a stroll in the sunshine, violating the honor code, what will become of them?
